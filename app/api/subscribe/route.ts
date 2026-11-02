@@ -4,6 +4,7 @@ import {
   welcomeHtml,
   welcomeText,
 } from "@/lib/welcome-email";
+import { unsubscribeLinks } from "@/lib/unsubscribe";
 
 export const runtime = "nodejs";
 
@@ -154,14 +155,20 @@ export async function POST(request: Request) {
       await storeContact(AUDIENCE_ID, email);
     }
 
+    // Links point back at whichever deployment the reader signed up on.
+    const unsubscribe = unsubscribeLinks(new URL(request.url).origin, email);
+
     await resend("/emails", {
       from: FROM,
       to: [email],
       subject: WELCOME_SUBJECT,
-      html: welcomeHtml(),
-      text: welcomeText(),
+      html: welcomeHtml(unsubscribe.page),
+      text: welcomeText(unsubscribe.page),
       headers: {
-        "List-Unsubscribe": `<mailto:${FROM.replace(/^.*<|>$/g, "")}?subject=Unsubscribe>`,
+        // Gmail and Yahoo show their own Unsubscribe button from these two
+        // headers (RFC 8058), and treat list mail without them as suspect.
+        "List-Unsubscribe": `<${unsubscribe.oneClick}>, <mailto:${FROM.replace(/^.*<|>$/g, "")}?subject=Unsubscribe>`,
+        "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
       },
     });
 

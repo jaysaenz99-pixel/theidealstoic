@@ -35,7 +35,7 @@ const CHAPTER_URL = `${SITE}/christ-the-ideal-stoic-introduction.pdf`;
 export const WELCOME_SUBJECT =
   "Your introduction to Christ the Ideal Stoic";
 
-export function welcomeText() {
+export function welcomeText(unsubscribeUrl: string) {
   return [
     "CHRIST THE IDEAL STOIC",
     "",
@@ -60,10 +60,11 @@ export function welcomeText() {
     "",
     "Your address is never sold or passed to anyone else. Reply to this message",
     "at any time to be taken off the list.",
+    `Unsubscribe: ${unsubscribeUrl}`,
   ].join("\n");
 }
 
-export function welcomeHtml() {
+export function welcomeHtml(unsubscribeUrl: string) {
   return `<!doctype html>
 <html lang="en">
 <head>
@@ -121,6 +122,7 @@ export function welcomeHtml() {
   <tr>
     <td style="background:${NAVY};padding:28px 40px;text-align:center;">
       <p style="margin:0;font-family:${SANS};font-size:11px;line-height:1.7;color:#a9a293;">Your address is never sold or passed to anyone else.<br>Reply to this message at any time to be taken off the list.</p>
+      <p style="margin:10px 0 0;font-family:${SANS};font-size:11px;"><a href="${unsubscribeUrl}" style="color:#a9a293;">Unsubscribe</a></p>
       <p style="margin:14px 0 0;font-family:${SANS};font-size:11px;color:${GOLD_DEEP};">&copy; 2026 Jay Saenz</p>
     </td>
   </tr>

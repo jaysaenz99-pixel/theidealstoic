@@ -993,6 +993,29 @@ a:hover {
   padding: 22px 0;
 }
 
+/* Said twice on purpose: once before they sign up, once at the moment they
+   go looking. Only the instruction is capitalised — a whole sentence in caps
+   reads as shouting and is measurably harder to scan. */
+.signup__spam {
+  font-family: var(--sans);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: var(--ivory-100);
+  margin-top: 2px;
+}
+
+.signup__spam strong {
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--gold-400);
+}
+
+.signup__note strong {
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--gold-400);
+}
+
 .signup__error {
   font-family: var(--sans);
   font-size: 14px;

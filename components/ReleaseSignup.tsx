@@ -79,9 +79,16 @@ export default function ReleaseSignup() {
 
         <div aria-live="polite">
           {status === "done" ? (
-            <p className="signup__thanks">
-              Thank you &mdash; the introduction is on its way to your inbox.
-            </p>
+            <>
+              <p className="signup__thanks">
+                Thank you &mdash; the introduction is on its way to your
+                inbox.
+              </p>
+              <p className="signup__spam">
+                If it isn&rsquo;t there,{" "}
+                <strong>CHECK YOUR SPAM FOLDER</strong>
+              </p>
+            </>
           ) : (
             <>
               <form
@@ -136,8 +143,10 @@ export default function ReleaseSignup() {
                 data-reveal
                 style={{ "--reveal-delay": "260ms" } as React.CSSProperties}
               >
-                Unsubscribe in a click. Your address is never sold or passed to
-                anyone else.
+                The introduction arrives straight away &mdash; if you
+                don&rsquo;t see it, <strong>CHECK YOUR SPAM FOLDER</strong>.
+                Unsubscribe in a click. Your address is never sold or
+                passed to anyone else.
               </p>
             </>
           )}
