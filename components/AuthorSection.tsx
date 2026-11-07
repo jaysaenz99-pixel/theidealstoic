@@ -1,6 +1,9 @@
 import Image from "next/image";
 import portrait from "@/public/assets/author-portrait.jpg";
 
+/** Jay's own site: his essays, newsletter and reading list. */
+export const AUTHOR_SITE = "https://jaysaenzmd.com";
+
 export default function AuthorSection() {
   return (
     <section id="author" className="section">
@@ -48,6 +51,12 @@ export default function AuthorSection() {
               </span>
             </p>
           </div>
+
+          <p className="author__more" data-reveal>
+            <a className="link-quiet" href={AUTHOR_SITE}>
+              Read Jay&rsquo;s essays at jaysaenzmd.com &rarr;
+            </a>
+          </p>
         </div>
       </div>
     </section>

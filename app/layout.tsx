@@ -108,6 +108,7 @@ const JSON_LD = {
       "@type": "Person",
       "@id": `${SITE}/#author`,
       name: "Jay Saenz, MD",
+      url: "https://jaysaenzmd.com",
       jobTitle: "Orthopedic surgeon",
       homeLocation: {
         "@type": "Place",

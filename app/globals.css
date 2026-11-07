@@ -882,6 +882,10 @@ a:hover {
   margin: 18px 0 40px;
 }
 
+.author__more {
+  margin-top: 32px;
+}
+
 .author__settled {
   color: var(--navy-900);
 }

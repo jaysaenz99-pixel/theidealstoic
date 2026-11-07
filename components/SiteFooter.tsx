@@ -1,3 +1,5 @@
+import { AUTHOR_SITE } from "./AuthorSection";
+
 export default function SiteFooter() {
   return (
     <footer className="site-footer">
@@ -12,8 +14,8 @@ export default function SiteFooter() {
             </p>
           </div>
           <div className="site-footer__meta">
-            <a className="site-footer__link" href="https://theidealstoic.com">
-              theidealstoic.com
+            <a className="site-footer__link" href={AUTHOR_SITE}>
+              More from Jay at jaysaenzmd.com
             </a>
             <p className="site-footer__copy">&copy; 2026</p>
           </div>
