@@ -56,7 +56,7 @@ export default function ReleaseSignup() {
       <div className="grain grain--section" aria-hidden="true" />
       <div className="container signup__inner">
         <p className="label label--on-dark" data-reveal>
-          Before January 19
+          Out now
         </p>
 
         <h2
@@ -72,9 +72,9 @@ export default function ReleaseSignup() {
           data-reveal
           style={{ "--reveal-delay": "140ms" } as React.CSSProperties}
         >
-          Leave your address and the book&rsquo;s introduction comes straight to
-          your inbox &mdash; along with word when the book is published on
-          January 19, and now and then afterwards.
+          The book is out. Leave your address and the introduction comes
+          straight to your inbox, so you can read the opening before you buy
+          &mdash; and hear from me now and then afterwards.
         </p>
 
         <div aria-live="polite">

@@ -1,4 +1,5 @@
 import BookMockup from "./BookMockup";
+import { BUY_LABEL, BUY_URL } from "@/lib/book";
 
 export default function Hero() {
   return (
@@ -6,7 +7,7 @@ export default function Hero() {
       <div className="container hero__grid">
         <div>
           <p className="eyebrow" data-reveal>
-            Forthcoming &middot; January 19, 2027
+            Available now
           </p>
 
           <h1
@@ -42,6 +43,14 @@ export default function Hero() {
             data-reveal
             style={{ "--reveal-delay": "300ms" } as React.CSSProperties}
           >
+            <a
+              href={BUY_URL}
+              className="btn btn--solid"
+              target="_blank"
+              rel="noopener"
+            >
+              {BUY_LABEL}
+            </a>
             <a href="#notify" className="btn">
               Read the introduction
             </a>

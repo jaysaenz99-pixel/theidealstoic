@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { BUY_LABEL, BUY_URL } from "@/lib/book";
 
 const LINKS = [
   { href: "#book", label: "The Book" },
@@ -47,8 +48,13 @@ export default function SiteHeader() {
               </a>
             ))}
           </div>
-          <a href="#notify" className="btn btn--sm">
-            Read the Introduction
+          <a
+            href={BUY_URL}
+            className="btn btn--sm btn--solid"
+            target="_blank"
+            rel="noopener"
+          >
+            {BUY_LABEL}
           </a>
         </div>
       </nav>
