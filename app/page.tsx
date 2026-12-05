@@ -1,5 +1,6 @@
 import AuthorSection from "@/components/AuthorSection";
 import BookThesis from "@/components/BookThesis";
+import EarlyPraise from "@/components/EarlyPraise";
 import EditorialSection from "@/components/EditorialSection";
 import Hero from "@/components/Hero";
 import PhilosopherBridge from "@/components/PhilosopherBridge";
@@ -16,6 +17,7 @@ export default function Page() {
       <SiteHeader />
       <main>
         <Hero />
+        <EarlyPraise />
         <BookThesis />
         <EditorialSection />
         <VirtuesIndex />
