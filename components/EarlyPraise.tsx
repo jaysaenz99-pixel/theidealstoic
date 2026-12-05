@@ -15,6 +15,15 @@ type Blurb = {
 
 const BLURBS: Blurb[] = [
   {
+    // Leads because it is evidence rather than opinion: an action with a
+    // number on it, which a reader cannot discount the way they discount
+    // "extraordinary".
+    quote:
+      "I bought this book myself and enjoyed it so much that I bought 25 more copies to share with friends and family.",
+    name: "Tom Latkovic",
+    source: "Amazon",
+  },
+  {
     // Answers: I like the Stoics, but how does that sit with my faith?
     quote:
       "Having long been drawn to the wisdom of thinkers like Seneca and Marcus Aurelius, I’ve sometimes struggled with how to reconcile that philosophy with my Christian faith. The author does this beautifully.",

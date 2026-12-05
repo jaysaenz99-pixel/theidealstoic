@@ -707,10 +707,23 @@ a:hover {
     gap: 0 56px;
   }
 
-  /* With two columns the first row is the top row, so both of its cells
-     lose the divider rather than only the very first. */
-  .praise__item:nth-child(-n + 2) {
-    border-top: 0;
+  /* Five quotes would leave an orphan in a two-column grid, so the first
+     spans the width as an opener and the remaining four sit two by two.
+     Centred, so the hanging quote mark is turned off for this one only. */
+  .praise__item:first-child {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding-bottom: 42px;
+  }
+
+  .praise__item:first-child .praise__quote {
+    font-size: clamp(24px, 2.8vw, 31px);
+    max-width: 740px;
+    margin-inline: auto;
+  }
+
+  .praise__item:first-child .praise__quote::before {
+    margin-left: 0;
   }
 }
 
