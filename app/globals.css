@@ -912,11 +912,11 @@ a:hover {
    prefer them. */
 .hero__also {
   font-family: var(--sans);
-  font-size: 13px;
+  font-size: 13.5px;
   line-height: 1.7;
   letter-spacing: 0.02em;
-  color: var(--stone-600);
-  margin-top: 20px;
+  color: var(--stone-800);
+  margin-top: 22px;
 }
 
 .hero__also a {

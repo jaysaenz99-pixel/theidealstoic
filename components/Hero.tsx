@@ -51,11 +51,16 @@ export default function Hero() {
             >
               {BUY_LABEL}
             </a>
-            <a href="#notify" className="btn">
-              Read the introduction
+            <a
+              href={AUDIOBOOK.url}
+              className="btn"
+              target="_blank"
+              rel="noopener"
+            >
+              Listen to the audiobook
             </a>
-            <a href="#argument" className="link-quiet">
-              Read the argument &darr;
+            <a href="#notify" className="link-quiet">
+              Read the introduction
             </a>
           </div>
 
@@ -67,10 +72,6 @@ export default function Hero() {
             Also at{" "}
             <a href={BARNES_NOBLE.url} target="_blank" rel="noopener">
               {BARNES_NOBLE.label}
-            </a>
-            . Audiobook at{" "}
-            <a href={AUDIOBOOK.url} target="_blank" rel="noopener">
-              {AUDIOBOOK.label}
             </a>
             .
           </p>
