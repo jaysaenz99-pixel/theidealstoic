@@ -23,8 +23,21 @@ export const BARNES_NOBLE = {
   url: "https://www.barnesandnoble.com/w/christ-the-ideal-stoic-jay-saenz/1152042616",
 };
 
-/** A different product, not another shop — so the page names it separately. */
+/**
+ * A different product, not another shop — so the page gives it its own
+ * button. Audible leads: it is where most listeners already have an account
+ * and credits, and it works on iOS, Android and the web, where Apple Books
+ * effectively needs an Apple device.
+ *
+ * The /pd/<ASIN> form, not the search URL it came from: that one carried a
+ * page-load id, a session ref and the search position it was found at.
+ */
 export const AUDIOBOOK = {
+  label: "Audible",
+  url: "https://www.audible.com/pd/B0HRXWL5HJ",
+};
+
+export const AUDIOBOOK_ALT = {
   label: "Apple Books",
   url: "https://books.apple.com/us/audiobook/christ-the-ideal-stoic-stoicism-gives-us-a/id6836188082",
 };

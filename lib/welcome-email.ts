@@ -12,7 +12,7 @@ const GOLD_DEEP = "#8a6f38";
 const STONE = "#6b6558";
 const INK = "#19202a";
 
-import { AMAZON, AUDIOBOOK, BARNES_NOBLE } from "@/lib/book";
+import { AMAZON, AUDIOBOOK, AUDIOBOOK_ALT, BARNES_NOBLE } from "@/lib/book";
 
 const SERIF = "Georgia, 'Times New Roman', Times, serif";
 const SANS = "'Helvetica Neue', Helvetica, Arial, sans-serif";
@@ -50,6 +50,7 @@ export function welcomeText(unsubscribeUrl: string) {
     `${AMAZON.label}: ${AMAZON.url}`,
     `${BARNES_NOBLE.label}: ${BARNES_NOBLE.url}`,
     `Audiobook — ${AUDIOBOOK.label}: ${AUDIOBOOK.url}`,
+    `Audiobook — ${AUDIOBOOK_ALT.label}: ${AUDIOBOOK_ALT.url}`,
     "",
     "You'll hear from me now and then afterwards, never often, and never",
     "with anything I wouldn't want to read myself.",
@@ -106,7 +107,7 @@ export function welcomeHtml(unsubscribeUrl: string) {
   <tr>
     <td style="padding:24px 40px 0;">
       <p style="margin:0 0 20px;font-family:${SERIF};font-size:17px;line-height:1.7;color:${INK};">Thank you for asking for it &mdash; it&rsquo;s linked below.</p>
-      <p style="margin:0 0 20px;font-family:${SERIF};font-size:17px;line-height:1.7;color:${INK};"><em>Christ the Ideal Stoic</em> is out now on <a href="${AMAZON.url}" style="color:${GOLD_DEEP};">Amazon</a> and <a href="${BARNES_NOBLE.url}" style="color:${GOLD_DEEP};">Barnes &amp; Noble</a>, and as an <a href="${AUDIOBOOK.url}" style="color:${GOLD_DEEP};">audiobook on Apple Books</a>. You&rsquo;ll hear from me now and then afterwards, never often, and never with anything I wouldn&rsquo;t want to read myself.</p>
+      <p style="margin:0 0 20px;font-family:${SERIF};font-size:17px;line-height:1.7;color:${INK};"><em>Christ the Ideal Stoic</em> is out now on <a href="${AMAZON.url}" style="color:${GOLD_DEEP};">Amazon</a> and <a href="${BARNES_NOBLE.url}" style="color:${GOLD_DEEP};">Barnes &amp; Noble</a>, and as an audiobook on <a href="${AUDIOBOOK.url}" style="color:${GOLD_DEEP};">Audible</a> and <a href="${AUDIOBOOK_ALT.url}" style="color:${GOLD_DEEP};">Apple Books</a>. You&rsquo;ll hear from me now and then afterwards, never often, and never with anything I wouldn&rsquo;t want to read myself.</p>
       <p style="margin:0 0 20px;font-family:${SERIF};font-size:17px;line-height:1.7;color:${INK};">What Marcus Aurelius, Seneca, and Epictetus discerned in fragments, Christ embodied completely. That is the argument, and I&rsquo;m glad you want to follow it.</p>
     </td>
   </tr>

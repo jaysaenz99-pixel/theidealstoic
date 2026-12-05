@@ -1,5 +1,11 @@
 import BookMockup from "./BookMockup";
-import { AUDIOBOOK, BARNES_NOBLE, BUY_LABEL, BUY_URL } from "@/lib/book";
+import {
+  AUDIOBOOK,
+  AUDIOBOOK_ALT,
+  BARNES_NOBLE,
+  BUY_LABEL,
+  BUY_URL,
+} from "@/lib/book";
 
 export default function Hero() {
   return (
@@ -72,6 +78,10 @@ export default function Hero() {
             Also at{" "}
             <a href={BARNES_NOBLE.url} target="_blank" rel="noopener">
               {BARNES_NOBLE.label}
+            </a>
+            . Audiobook also on{" "}
+            <a href={AUDIOBOOK_ALT.url} target="_blank" rel="noopener">
+              {AUDIOBOOK_ALT.label}
             </a>
             .
           </p>
