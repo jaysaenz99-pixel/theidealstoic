@@ -22,9 +22,10 @@ const BLURBS: Blurb[] = [
     source: "Amazon",
   },
   {
-    // Answers: will a philosophy book be a slog?
+    // Answers: will a philosophy book be a slog? Two consecutive thoughts
+    // from the same review, joined at the omission rather than reworded.
     quote:
-      "A philosophy book that is easy and enjoyable to read is almost an oxymoron, but somehow Saenz pulls it off.",
+      "The most thought-provoking book I have read in a long time, maybe ever\u2026 A philosophy book that is easy and enjoyable to read is almost an oxymoron, but somehow Saenz pulls it off.",
     name: "Elizabeth Tabor",
     source: "Amazon",
   },
