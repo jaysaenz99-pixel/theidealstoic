@@ -1,5 +1,5 @@
 import BookMockup from "./BookMockup";
-import { BUY_LABEL, BUY_URL } from "@/lib/book";
+import { AUDIOBOOK, BARNES_NOBLE, BUY_LABEL, BUY_URL } from "@/lib/book";
 
 export default function Hero() {
   return (
@@ -58,6 +58,22 @@ export default function Hero() {
               Read the argument &darr;
             </a>
           </div>
+
+          <p
+            className="hero__also"
+            data-reveal
+            style={{ "--reveal-delay": "360ms" } as React.CSSProperties}
+          >
+            Also at{" "}
+            <a href={BARNES_NOBLE.url} target="_blank" rel="noopener">
+              {BARNES_NOBLE.label}
+            </a>
+            . Audiobook at{" "}
+            <a href={AUDIOBOOK.url} target="_blank" rel="noopener">
+              {AUDIOBOOK.label}
+            </a>
+            .
+          </p>
         </div>
 
         <BookMockup />

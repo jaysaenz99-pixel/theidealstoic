@@ -907,6 +907,31 @@ a:hover {
    Signup — a private invitation
    ------------------------------------------------------------ */
 
+/* Other retailers and the audiobook, set below the buttons rather than
+   beside them: one place to buy should lead, the rest are for people who
+   prefer them. */
+.hero__also {
+  font-family: var(--sans);
+  font-size: 13px;
+  line-height: 1.7;
+  letter-spacing: 0.02em;
+  color: var(--stone-600);
+  margin-top: 20px;
+}
+
+.hero__also a {
+  color: var(--stone-800);
+  border-bottom: 1px solid var(--stone-400);
+  padding-bottom: 2px;
+  transition: border-color var(--dur-fast) var(--ease),
+    color var(--dur-fast) var(--ease);
+}
+
+.hero__also a:hover {
+  color: var(--navy-900);
+  border-bottom-color: var(--gold-500);
+}
+
 .signup {
   color: var(--ivory-100);
   padding-block: clamp(104px, 12vw, 180px);
